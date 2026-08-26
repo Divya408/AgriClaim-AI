@@ -1,0 +1,36 @@
+DEMO DOCUMENT — SYNTHETIC GOVERNMENT-STYLE GUIDANCE (NOT AN OFFICIAL CIRCULAR)
+
+TOPIC: FARMER DOCUMENTATION FOR DISASTER-RELATED CROP LOSS
+Farmers reporting crop loss due to a natural calamity are generally
+expected to keep the following ready when approaching the local
+agriculture office or insurer:
+- Land ownership / cultivation record (e.g., patta, chitta, or
+  equivalent local land record).
+- Proof of crop sown for the season (sowing certificate / self
+  declaration accepted by many schemes).
+- Aadhaar or equivalent identity document.
+- Bank passbook copy for direct benefit transfer, where applicable.
+
+TOPIC: DISASTER REPORTING WORKFLOW (GENERALIZED / SYNTHETIC)
+1. Report the damage to the village-level agriculture officer or the
+   toll-free helpline of the relevant scheme as soon as possible.
+2. A joint field inspection is typically scheduled by revenue and
+   agriculture department officials.
+3. A loss assessment report is prepared and forwarded to the
+   competent authority for verification.
+4. If the loss qualifies under an applicable scheme, compensation or
+   insurance settlement follows the authority's own timelines —
+   these are NOT determined by any AI tool.
+
+TOPIC: AGRICULTURAL ASSISTANCE PROCEDURES (GENERAL)
+Many state-level schemes provide input subsidy or relief assistance
+for crop damage caused by declared natural calamities, separate from
+any private/insurance settlement. Eligibility criteria, documentation,
+and relief amounts vary significantly by state/scheme and must be
+confirmed with the local agriculture department.
+
+DISCLAIMER: This is a synthetic, generalized document created for a
+final-year academic project (AgriClaim AI) to demonstrate retrieval
+over "government guidance"-style text. It does not represent any real
+scheme, department, or jurisdiction and must not be relied upon for
+actual claims or applications.

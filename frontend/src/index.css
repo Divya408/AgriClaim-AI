@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: #EEEADA;
+  background-image:
+    repeating-linear-gradient(180deg, rgba(74,56,38,0.035) 0px, rgba(74,56,38,0.035) 1px, transparent 1px, transparent 34px);
+  color: #242B1F;
+  font-family: "Inter", sans-serif;
+}
+
+::selection {
+  background: #D9A93B;
+  color: #242B1F;
+}
+
+.ledger-rule {
+  border-bottom: 1px solid rgba(74, 56, 38, 0.18);
+}
+
+.paper-card {
+  background: #F7F4E8;
+  border: 1px solid rgba(74, 56, 38, 0.14);
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #9C3D2E;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

@@ -1,0 +1,62 @@
+DEMO DOCUMENT — NOT AN OFFICIAL POLICY
+Demo Crop Insurance Policy (Synthetic Example)
+
+SECTION 1. PURPOSE OF COVER
+This synthetic demo policy illustrates the kind of clauses a real crop
+insurance policy might contain, so that the AgriClaim AI system has
+realistic text to retrieve from. It is NOT a real, legally binding
+insurance document and must not be used for actual claims.
+
+SECTION 2. COVERED PERILS
+The demo policy covers loss or damage to insured crops arising from:
+(a) Flood, excess rainfall, and waterlogging.
+(b) Drought and prolonged dry spells during critical crop growth stages.
+(c) Pest attacks of notified/declared severity.
+(d) Plant diseases recognised by the local agricultural department.
+(e) Hailstorm, cyclone, and other declared natural calamities.
+
+SECTION 3. NOTIFICATION PERIOD
+In the event of crop damage, the insured farmer should report the loss
+to the insurer or the nearest agricultural/insurance office within the
+applicable notification window — commonly within 72 hours of noticing
+the damage in real schemes, though the exact number of hours or days
+varies by policy and must be confirmed with the insurer directly.
+
+SECTION 4. DOCUMENTS TYPICALLY REQUIRED FOR A CLAIM
+1. Filled claim intimation form.
+2. Proof of land ownership or tenancy (land records / lease document).
+3. Sowing/crop registration certificate, where applicable.
+4. Photographs of the damaged field, ideally dated.
+5. Aadhaar or other government identity proof.
+6. Bank account details for settlement.
+7. Any prior loss-assessment report issued by a local agricultural officer.
+
+SECTION 5. LOSS ASSESSMENT CONCEPTS
+Loss assessment in real schemes generally involves:
+- A preliminary farmer-reported estimate.
+- A field-level joint inspection by an authorized surveyor or
+  agriculture department official.
+- Comparison against a normal/expected yield baseline for that crop
+  and season in the region.
+- A final assessed loss percentage determined ONLY by the authorized
+  assessor — never by the farmer or by any automated tool alone.
+
+SECTION 6. EXAMPLE POLICY CLAUSE — WATERLOGGING
+"Damage directly attributable to waterlogging arising from excess
+rainfall during the notified crop season, and reported within the
+applicable notification period with supporting evidence, may be
+eligible for assessment under this cover, subject to verification by
+an authorized surveyor."
+
+SECTION 7. EXCLUSIONS (EXAMPLE)
+Losses arising from poor agronomic practice, unauthorized land use
+change, or damage not reported within the applicable notification
+period are typically excluded from cover in real-world schemes.
+
+SECTION 8. IMPORTANT DISCLAIMER
+This is a demo/synthetic document created for a final-year academic
+project (AgriClaim AI). It illustrates common structures found in
+agricultural insurance policies but is NOT an authentic government or
+insurer document. Any real claim must be verified against the actual
+policy document and confirmed with the concerned insurer or government
+authority.
