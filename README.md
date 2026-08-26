@@ -8,7 +8,20 @@
 > authority.
 
 ---
+## 🌐 Live Demo
 
+- **App:** [https://agri-claim-ai-puce.vercel.app](https://agri-claim-ai-puce.vercel.app)
+- **API docs:** [https://agriclaim-ai-backend.onrender.com/docs](https://agriclaim-ai-backend.onrender.com/docs)
+
+Deployed as two services:
+- Frontend (React + Vite) → [Vercel](https://vercel.com)
+- Backend (FastAPI) → [Render](https://render.com) — free tier, running with a live LLM via [Groq](https://groq.com)'s OpenAI-compatible API.
+
+> **Note:** The backend is on Render's free tier, which spins down after ~15 minutes of
+> inactivity. The first request after a period of inactivity may take 30–60 seconds while the
+> service wakes up — this is expected, not a bug.
+
+---
 ## Table of Contents
 
 - [Project Overview](#project-overview)
